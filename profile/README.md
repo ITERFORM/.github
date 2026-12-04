@@ -91,7 +91,7 @@ Liquidity, order-book behaviour, spread, slippage, and execution quality are par
 
 The objective is to build and operate the entire market lifecycle within one coherent architecture, from observing market events to acting on them.
 
-### BTQ Render Engine
+### ISOMORPH's Render Engine
 
 The operator-facing side of ISOMORPH is built around an from scratch Engine, a native C++26/Vulkan trading terminal connected directly to the HotSpine market-data pipeline.
 
