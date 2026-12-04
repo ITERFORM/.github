@@ -7,11 +7,11 @@ ITERFORM is an independent research and engineering laboratory. We build systems
 
 Our work spans persistent memory, autonomous agents, inference engines, cryptographic infrastructure, private communication, research systems, and quantitative infrastructure.
 
-Some projects grew out of one another. Others started with entirely different problems. They were never designed as parts of one platform. What connects them is a recurring instinct: when something important is opaque, over-centralised, or outside our control, we try to understand it - and, when necessary, build it ourselves.
+Some projects grew out of one another. Others started with entirely different problems. They were never designed as parts of one platform. What connects them is a recurring instinct: when something important is opaque, over-centralised, or outside our control, we try to understand it, and, when necessary, build it ourselves.
 
 ## Selected Work
 
-### [Mazemaker](https://mazemaker.online) — Where it all began.
+### [Mazemaker](https://mazemaker.online): Where it all began.
 
 Agents forget. Mazemaker was built to change that.
 
@@ -27,7 +27,7 @@ It goes further than presenting capabilities. The technical evidence ledger conn
 
 The presentation is deliberately ambitious, but it isn't decoration around an otherwise opaque product. The website makes the engineering tangible and gives people a way to explore the system for themselves.
 
-### [Ariadne](https://github.com/ITERFORM/Ariadne) — The thread through the maze.
+### [Ariadne](https://github.com/ITERFORM/Ariadne): The thread through the maze.
 
 Ariadne grew out of the work on Mazemaker and autonomous agents.
 
@@ -37,7 +37,7 @@ The idea is simple: an agent should be more than a conversation loop with tools 
 
 Ariadne brings the agent runtime under direct control, from inference transport and context management to tool execution and the terminal interface.
 
-### [Limbo](https://github.com/ITERFORM/Limbo) — The engine beneath the engine.
+### [Limbo](https://github.com/ITERFORM/Limbo): The engine beneath the engine.
 
 An independent inference engine, built from scratch in C++20 and CUDA.
 
@@ -51,7 +51,7 @@ Ariadne can run directly on Limbo, but both remain independent systems with expl
 
 The maze came first. The thread came next. The engine followed.
 
-### [Iris](https://github.com/ITERFORM/Iris) — Messages between worlds.
+### [Iris](https://github.com/ITERFORM/Iris): Messages between worlds.
 
 Iris started with a simple question: what does a messenger actually need?
 
@@ -65,7 +65,7 @@ Built around established cryptographic building blocks, with Tor integration, of
 
 Somewhere along the way, Iris stopped being just a messaging app and became an argument with the network.
 
-### [Remainder](https://remainder.online) — What plain search subtracts. Recursively.
+### [Remainder](https://remainder.online): What plain search subtracts. Recursively.
 
 Remainder is home to PULSE, a multi-source research engine built around a different idea of search.
 
@@ -77,17 +77,19 @@ The difference is between seeing the result and understanding the path that led 
 
 Local-first operation, user-owned model credentials, and an architecture designed to keep research and its underlying data under the operator's control.
 
-### [ISOMORPH](https://github.com/ITERFORM/ISOMORPH) — One market model. No simulation/live split-brain.
+### [ISOMORPH](https://github.com/ITERFORM/ISOMORPH): One market model. No simulation/live split-brain.
 
-A unified event-native architecture for quantitative trading, market microstructure, and high-performance execution.
+Full-stack, event-native trading infrastructure spanning market data, market microstructure intelligence, quantitative research, and high-performance execution.
 
-ISOMORPH brings historical research, strategy development, market intelligence, and live execution into one consistent event model.
+ISOMORPH connects multi-venue market data acquisition, high-throughput event processing, native market intelligence, quantitative strategy research, historical event replay, and live execution within one consistent event model.
 
-Python provides the research environment. C++ handles performance-sensitive processing. Shared-memory infrastructure connects the components, while persistent market data provides reproducibility and auditability.
+Python provides the research and strategy environment. Native C++ handles performance-critical market-data acquisition, processing, and real-time detection. HotSpine's shared-memory infrastructure connects the components. SQL Server provides the persistent backbone for exchange-wide market-data ingestion, capturing complete venue coverage, full-depth L2 order books, and high-volume event streams. The entire pipeline is engineered to handle extreme ingestion bursts under constrained hardware while maintaining microsecond timestamp precision, historical integrity, reproducibility, and auditability.
 
-A backtest shouldn't operate in a conveniently different universe from live trading. Market conditions, liquidity, order-book behaviour, slippage, and execution quality are part of the same problem.
+Historical research and live trading operate on the same event semantics, analytical logic, and strategy architecture. There is no separate simulation model that conveniently forgets about real market conditions.
 
-The objective is to make the transition from research to execution an engineering problem, not an exercise in maintaining two disconnected systems.
+Liquidity, order-book behaviour, spread, slippage, and execution quality are part of the same problem, not considerations added after a strategy has already been developed.
+
+The objective is to build and operate the entire market lifecycle within one coherent architecture, from observing market events to acting on them.
 
 ## Principles
 
@@ -109,9 +111,7 @@ Systems and the instruments used to evaluate them evolve together. We don't trea
 
 **First-principles engineering**
 
-We want to understand the parts that matter. Critical paths should be measurable, understandable, and under our control — not buried under layers of abstraction that nobody can explain when something goes wrong.
-
----
+We want to understand the parts that matter. Critical paths should be measurable, understandable, and under our control, not buried under layers of abstraction that nobody can explain when something goes wrong.
 
 ## A family of accidents.
 
