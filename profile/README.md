@@ -91,6 +91,18 @@ Liquidity, order-book behaviour, spread, slippage, and execution quality are par
 
 The objective is to build and operate the entire market lifecycle within one coherent architecture, from observing market events to acting on them.
 
+### BTQ Render Engine
+
+The operator-facing side of ISOMORPH is built around an from scratch Engine, a native C++26/Vulkan trading terminal connected directly to the HotSpine market-data pipeline.
+
+It turns live market data into an interactive workspace for market observation, microstructure analysis, and trading operations. Full-depth order book views, DOM surfaces, liquidity heatmaps, depth charts, footprint analysis, volume profiles, TPO, time and sales, historical order book views, and chart replay all operate within the same environment.
+
+The terminal also brings together technical analysis, market screening, correlation and options analytics, alerts, order management, position monitoring, and risk assessment. [HIGHLY EXPERIMENTAL Proof of Concepts]
+
+Rendering has its own dedicated engineering: order book geometry batching, adaptive footprint level-of-detail, chart and panel culling, frame pacing, adaptive quality, GPU memory management, and performance instrumentation.
+
+It is not a collection of charts attached to a trading backend. It is the interface through which the underlying market infrastructure becomes observable and usable.
+
 ## Principles
 
 **Ownership by construction**
