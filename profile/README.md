@@ -79,7 +79,7 @@ Local-first operation, user-owned model credentials, and an architecture designe
 
 ### [ISOMORPH](https://github.com/ITERFORM/ISOMORPH) — One market model. No simulation/live split-brain.
 
-Event-native market research and execution infrastructure.
+A unified event-native architecture for quantitative trading, market microstructure, and high-performance execution.
 
 ISOMORPH brings historical research, strategy development, market intelligence, and live execution into one consistent event model.
 
